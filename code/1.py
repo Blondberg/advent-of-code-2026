@@ -2,7 +2,7 @@ from collections import Counter
 
 from util import get_input
 
-lines = get_input("1.txt")
+lines = list(map(int, get_input("1.txt")))
 
 
 def v1():

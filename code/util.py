@@ -1,5 +1,5 @@
-def get_input(path: str) -> list[int]:
+def get_input(path: str) -> list[str]:
     with open(path, "r") as f:
-        lines = [int(line.rstrip("\n")) for line in f]
+        lines = [line.rstrip("\n") for line in f]
 
     return lines
